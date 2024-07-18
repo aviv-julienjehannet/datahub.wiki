@@ -13,6 +13,7 @@ Windows version: 10.0.22631.3880
 # Debian/Ubuntu dependencies
 
 ```shell
+sudo apt install python3-dev python3-venv
 sudo apt install python3-setuptools python3-pip
 sudo apt install python3.10-venv libkrb5-dev libsasl2-dev python-dev-is-python3 libldap2-dev libssl-dev
 
