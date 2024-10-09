@@ -61,4 +61,22 @@ cd metadata-ingestion
 ../gradlew :metadata-ingestion:installDev
 ```
 
-See https://datahubproject.io/docs/developers/
+# Testing
+
+```
+# Follow standard install from source procedure - see above.
+
+# Install, including all dev requirements.
+pip install -e '.[dev]'
+
+# For running integration tests, you can use
+pip install -e '.[integration-tests]'
+
+# Run the full testing suite
+pytest -vv
+```
+
+# Resources
+
+- https://datahubproject.io/docs/metadata-ingestion/developing/#testing
+- https://datahubproject.io/docs/developers/
