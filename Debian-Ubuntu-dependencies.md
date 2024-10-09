@@ -10,6 +10,12 @@ DXCore version: 10.0.26091.1-240325-1447.ge-release
 Windows version: 10.0.22631.3880
 ```
 
+Install Debian image
+
+```
+wsl --install -d debian
+```
+
 # Requirements
 
 - [Installing gh on Linux and BSD](https://github.com/cli/cli/blob/trunk/docs/install_linux.md)
