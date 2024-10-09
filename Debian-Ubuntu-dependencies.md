@@ -27,8 +27,12 @@ Windows version: 10.0.22631.3880
 - Authenticate against github.com
 
 ```
-TOKEN=$(gh auth token)                   # On Windows
-echo $TOKEN | gh auth login --with-token # On WSL
+# On Windows
+TOKEN=$(gh auth token)
+
+# On WSL
+export BROWSER='/mnt/c/Program\ Files/Mozilla\ Firefox/firefox.exe'
+echo $TOKEN | gh auth login --with-token
 ```
 
 # Debian/Ubuntu dependencies
