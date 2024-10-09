@@ -38,8 +38,17 @@ sudo apt install python3-dev python3-venv
 sudo apt install python3-setuptools python3-pip
 sudo apt install python3.10-venv libkrb5-dev libsasl2-dev python-dev-is-python3 libldap2-dev libssl-dev
 sudo apt install openjdk-17-jdk
+```
+
+# Build
+ 
+```
+gh repo clone aviv-julienjehannet/datahub
+cd datahub
 
 ./gradlew
 cd metadata-ingestion
 ../gradlew :metadata-ingestion:installDev
 ```
+
+See https://datahubproject.io/docs/developers/
