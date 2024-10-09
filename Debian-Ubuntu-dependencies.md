@@ -13,7 +13,7 @@ Windows version: 10.0.22631.3880
 Install Debian image
 
 ```
-wsl --install -d debian
+wsl --install -d Debian
 ```
 
 # Requirements
