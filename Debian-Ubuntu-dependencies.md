@@ -76,6 +76,15 @@ pip install -e '.[integration-tests]'
 pytest -vv
 ```
 
+# Publish
+
+Bump devel version in `src/datahub/__init__.py`, then build package:
+
+```
+python -m build
+```
+
+
 # Resources
 
 - https://datahubproject.io/docs/metadata-ingestion/developing/#testing
