@@ -68,6 +68,8 @@ cd metadata-ingestion
 source venv/bin/activate
 datahub version  # should print "DataHub CLI version: unavailable (installed in develop mode)"
 
+/etc/init.d/docker start
+
 # Install, including all dev requirements.
 pip install -e '.[dev]'
 
