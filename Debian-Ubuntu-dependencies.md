@@ -64,7 +64,9 @@ cd metadata-ingestion
 # Testing
 
 ```
-# Follow standard install from source procedure - see above.
+cd metadata-ingestion
+source venv/bin/activate
+datahub version  # should print "DataHub CLI version: unavailable (installed in develop mode)"
 
 # Install, including all dev requirements.
 pip install -e '.[dev]'
